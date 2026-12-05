@@ -69,3 +69,10 @@ The API can be tested in Postman using the examples above. The screenshots below
 - Add a failure screenshot (for example, a reporter with an empty name returning 400) at `docs/screenshots/postman-failure.png`.
 
 Once added, link or embed them here so the README contains the required evidence.
+
+## Thunder Client verification screenshots
+
+![Successful POST](docs/screenshots/Thunder_Clint-Success.png)
+
+![Failed POST](docs/screenshots/Thunder_Clint-Failure.png)
+
