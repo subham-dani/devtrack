@@ -19,7 +19,12 @@ TEMPLATES = []
 WSGI_APPLICATION = "devtrack.wsgi.application"
 ASGI_APPLICATION = "devtrack.asgi.application"
 
-DATABASES = {}
+DATABASES = {
+    "default": {
+        "ENGINE": "django.db.backends.sqlite3",
+        "NAME": ":memory:",
+    }
+}
 LANGUAGE_CODE = "en-us"
 TIME_ZONE = "UTC"
 USE_I18N = True
